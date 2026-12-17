@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #FFF4EA;
+  --bg-surface: #FFFBF6;
+  --border-subtle: #F0E2D3;
+  --color-primary: #E63B2E;
+  --color-primary-hover: #C92A1E;
+  --color-primary-soft: #FCE8E6;
+  --color-accent-blue: #1F4FA3;
+  --text-main: #2A1F1A;
+  --text-muted: #7A6A5F;
+  --status-open: #2E9E5B;
+  --status-closed: #B8ADA3;
+  --shadow-card: 0 4px 16px rgba(120, 80, 40, 0.08);
+}
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-canvas);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Aksesibilitas: fokus keyboard selalu terlihat jelas */
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

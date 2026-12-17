@@ -1,0 +1,1 @@
+import{j as e}from"./index-BEjnPnqK.js";import{T as a}from"./_TemplateTenantPage-B2Z0PSMm.js";function r(){return e.jsx(a,{tenantId:"ayam-geprek",ownerHint:"Tim Tenant 2 — Ayam Geprek"})}export{r as default};

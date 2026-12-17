@@ -1,0 +1,1 @@
+import{j as a}from"./index-BEjnPnqK.js";import{T as t}from"./_TemplateTenantPage-B2Z0PSMm.js";function m(){return a.jsx(t,{tenantId:"mi-ayam",ownerHint:"Tim Tenant 1 — Mi Ayam"})}export{m as default};
