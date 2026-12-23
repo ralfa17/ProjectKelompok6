@@ -148,7 +148,22 @@ export const MOCK_MENUS = [
     description: 'Teh melati dingin manis pas untuk jam istirahat.',
     isAvailable: true,
     isFavorite: true,
-    options: [],
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 2000 },
+        ],
+      },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+        ],
+      },
+    ],    
   },
   {
     id: 'menu-minum-2',
@@ -161,7 +176,283 @@ export const MOCK_MENUS = [
     description: 'Espresso robusta dengan susu segar dan gula aren.',
     isAvailable: true,
     isFavorite: true,
-    options: [],
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+        ],
+      },
+    ],
+  },
+  // ===== Menu Minuman baru (id menu-minum-3 s.d. menu-minum-12) =====
+  {
+    id: 'menu-minum-3',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Americano',
+    price: 10000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Espresso dengan air, rasa kopi bersih dan tegas tanpa susu.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+      {
+        group: 'Suhu',
+        choices: [
+          { label: 'Hot', extraPrice: 0 },
+          { label: 'Ice', extraPrice: 0 },
+        ],
+      },
+            {
+        group: 'Tambahan',
+        choices: [
+          { label: 'Tanpa tambahan', extraPrice: 0 },
+          { label: 'Extra shot', extraPrice: 3000 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-4',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Cappuccino',
+    price: 13000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Espresso dengan susu dan foam lembut.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+      {
+        group: 'Suhu',
+        choices: [
+          { label: 'Hot', extraPrice: 0 },
+          { label: 'Ice', extraPrice: 0 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-5',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Matcha Latte',
+    price: 14000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Matcha dengan susu segar, creamy dan tidak terlalu manis.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+      {
+        group: 'Suhu',
+        choices: [
+          { label: 'Hot', extraPrice: 0 },
+          { label: 'Ice', extraPrice: 0 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-6',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Cokelat',
+    price: 11000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Cokelat pekat dengan susu, manis dan creamy.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+      {
+        group: 'Suhu',
+        choices: [
+          { label: 'Hot', extraPrice: 0 },
+          { label: 'Ice', extraPrice: 0 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-7',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Lemon Tea',
+    price: 7000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Teh dengan perasan lemon, segar dan sedikit asam.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+      {
+        group: 'Suhu',
+        choices: [
+          { label: 'Hot', extraPrice: 0 },
+          { label: 'Ice', extraPrice: 0 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-8',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Thai Tea',
+    price: 9000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Teh Thailand dengan susu, disajikan dingin.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+        {
+        group: 'Tambahan',
+        choices: [
+          { label: 'Tanpa tambahan', extraPrice: 0 },
+          { label: 'Boba', extraPrice: 3000 },
+          { label: 'Jelly', extraPrice: 2000 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-9',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Es Jeruk Peras',
+    price: 8000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Jeruk peras segar dengan es, asam manis pas.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-10',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Jus Alpukat',
+    price: 12000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Alpukat kental dengan susu dan sedikit cokelat, disajikan dingin.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-11',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Jus Semangka',
+    price: 9000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Semangka segar diblender dengan es, tanpa tambahan susu.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-12',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Es Susu Stroberi',
+    price: 10000,
+    category: 'Minuman',
+    imageUrl: null,
+    description: 'Susu dingin dengan sirup stroberi yang manis.',
+    isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+    ],
   },
 ];
 
