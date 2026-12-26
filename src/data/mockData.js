@@ -41,7 +41,7 @@ export const MOCK_TENANTS = [
     isOpen: true,
     estimatedMinutes: 5,
     rating: 4.7,
-    imageUrl: null,
+    imageUrl: '/images/Minuman/kedaikopi.png',
     description: 'Es teh manis, kopi susu gula aren, dan jus buah segar.',
   },
 ];
@@ -144,7 +144,7 @@ export const MOCK_MENUS = [
     name: 'Es Teh Manis',
     price: 4000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/es%20teh%20manis.png',
     description: 'Teh melati dingin manis pas untuk jam istirahat.',
     isAvailable: true,
     isFavorite: true,
@@ -161,9 +161,18 @@ export const MOCK_MENUS = [
         choices: [
           { label: 'Normal', extraPrice: 0 },
           { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
         ],
       },
-    ],    
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+          { label: 'Tanpa es', extraPrice: 0 },
+        ],
+      },
+    ],
   },
   {
     id: 'menu-minum-2',
@@ -172,7 +181,7 @@ export const MOCK_MENUS = [
     name: 'Es Kopi Susu Gula Aren',
     price: 12000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Es%20Kopi%20Susu%20Gula%20Aren.png',
     description: 'Espresso robusta dengan susu segar dan gula aren.',
     isAvailable: true,
     isFavorite: true,
@@ -185,15 +194,24 @@ export const MOCK_MENUS = [
         ],
       },
       {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
+        ],
+      },
+      {
         group: 'Es',
         choices: [
           { label: 'Es normal', extraPrice: 0 },
           { label: 'Es sedikit', extraPrice: 0 },
+          { label: 'Tanpa es', extraPrice: 0 },
         ],
       },
     ],
   },
-  // ===== Menu Minuman baru (id menu-minum-3 s.d. menu-minum-12) =====
+  // Menu Minuman tambahan (id menu-minum-3 s.d. menu-minum-13)
   {
     id: 'menu-minum-3',
     tenantId: 'minuman',
@@ -201,7 +219,7 @@ export const MOCK_MENUS = [
     name: 'Americano',
     price: 10000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Americano.png',
     description: 'Espresso dengan air, rasa kopi bersih dan tegas tanpa susu.',
     isAvailable: true,
     isFavorite: false,
@@ -216,14 +234,28 @@ export const MOCK_MENUS = [
       {
         group: 'Suhu',
         choices: [
-          { label: 'Hot', extraPrice: 0 },
           { label: 'Ice', extraPrice: 0 },
+          { label: 'Hot', extraPrice: 0 },
         ],
       },
-            {
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Tanpa gula', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Normal', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+        ],
+      },
+      {
         group: 'Tambahan',
         choices: [
-          { label: 'Tanpa tambahan', extraPrice: 0 },
           { label: 'Extra shot', extraPrice: 3000 },
         ],
       },
@@ -236,7 +268,7 @@ export const MOCK_MENUS = [
     name: 'Cappuccino',
     price: 13000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Cappuccino.png',
     description: 'Espresso dengan susu dan foam lembut.',
     isAvailable: true,
     isFavorite: false,
@@ -251,8 +283,29 @@ export const MOCK_MENUS = [
       {
         group: 'Suhu',
         choices: [
-          { label: 'Hot', extraPrice: 0 },
           { label: 'Ice', extraPrice: 0 },
+          { label: 'Hot', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Tambahan',
+        choices: [
+          { label: 'Extra shot', extraPrice: 3000 },
         ],
       },
     ],
@@ -264,7 +317,7 @@ export const MOCK_MENUS = [
     name: 'Matcha Latte',
     price: 14000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Matcha%20Latte.png',
     description: 'Matcha dengan susu segar, creamy dan tidak terlalu manis.',
     isAvailable: true,
     isFavorite: false,
@@ -279,8 +332,23 @@ export const MOCK_MENUS = [
       {
         group: 'Suhu',
         choices: [
-          { label: 'Hot', extraPrice: 0 },
           { label: 'Ice', extraPrice: 0 },
+          { label: 'Hot', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
         ],
       },
     ],
@@ -292,7 +360,7 @@ export const MOCK_MENUS = [
     name: 'Cokelat',
     price: 11000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Cokelat.png',
     description: 'Cokelat pekat dengan susu, manis dan creamy.',
     isAvailable: true,
     isFavorite: false,
@@ -307,8 +375,23 @@ export const MOCK_MENUS = [
       {
         group: 'Suhu',
         choices: [
-          { label: 'Hot', extraPrice: 0 },
           { label: 'Ice', extraPrice: 0 },
+          { label: 'Hot', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
         ],
       },
     ],
@@ -320,7 +403,7 @@ export const MOCK_MENUS = [
     name: 'Lemon Tea',
     price: 7000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Lemon%20Tea.png',
     description: 'Teh dengan perasan lemon, segar dan sedikit asam.',
     isAvailable: true,
     isFavorite: false,
@@ -335,8 +418,23 @@ export const MOCK_MENUS = [
       {
         group: 'Suhu',
         choices: [
-          { label: 'Hot', extraPrice: 0 },
           { label: 'Ice', extraPrice: 0 },
+          { label: 'Hot', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
         ],
       },
     ],
@@ -348,7 +446,7 @@ export const MOCK_MENUS = [
     name: 'Thai Tea',
     price: 9000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Thai%20Tea.png',
     description: 'Teh Thailand dengan susu, disajikan dingin.',
     isAvailable: true,
     isFavorite: false,
@@ -360,10 +458,24 @@ export const MOCK_MENUS = [
           { label: 'Large 350 ml', extraPrice: 4000 },
         ],
       },
-        {
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+          { label: 'Tanpa es', extraPrice: 0 },
+        ],
+      },
+      {
         group: 'Tambahan',
         choices: [
-          { label: 'Tanpa tambahan', extraPrice: 0 },
           { label: 'Boba', extraPrice: 3000 },
           { label: 'Jelly', extraPrice: 2000 },
         ],
@@ -377,7 +489,7 @@ export const MOCK_MENUS = [
     name: 'Es Jeruk Peras',
     price: 8000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Es%20Jeruk%20Peras.png',
     description: 'Jeruk peras segar dengan es, asam manis pas.',
     isAvailable: true,
     isFavorite: false,
@@ -389,6 +501,22 @@ export const MOCK_MENUS = [
           { label: 'Large 350 ml', extraPrice: 4000 },
         ],
       },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+          { label: 'Tanpa es', extraPrice: 0 },
+        ],
+      },
     ],
   },
   {
@@ -398,7 +526,7 @@ export const MOCK_MENUS = [
     name: 'Jus Alpukat',
     price: 12000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Jus%20Alpukat.png',
     description: 'Alpukat kental dengan susu dan sedikit cokelat, disajikan dingin.',
     isAvailable: true,
     isFavorite: false,
@@ -410,6 +538,22 @@ export const MOCK_MENUS = [
           { label: 'Large 350 ml', extraPrice: 4000 },
         ],
       },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+          { label: 'Tanpa es', extraPrice: 0 },
+        ],
+      },
     ],
   },
   {
@@ -419,7 +563,7 @@ export const MOCK_MENUS = [
     name: 'Jus Semangka',
     price: 9000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Jus%20Semangka.png',
     description: 'Semangka segar diblender dengan es, tanpa tambahan susu.',
     isAvailable: true,
     isFavorite: false,
@@ -431,6 +575,22 @@ export const MOCK_MENUS = [
           { label: 'Large 350 ml', extraPrice: 4000 },
         ],
       },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+          { label: 'Tanpa gula', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+          { label: 'Tanpa es', extraPrice: 0 },
+        ],
+      },
     ],
   },
   {
@@ -440,9 +600,45 @@ export const MOCK_MENUS = [
     name: 'Es Susu Stroberi',
     price: 10000,
     category: 'Minuman',
-    imageUrl: null,
+    imageUrl: '/images/Minuman/Es%20Susu%20Stroberi.png',
     description: 'Susu dingin dengan sirup stroberi yang manis.',
     isAvailable: true,
+    isFavorite: false,
+    options: [
+      {
+        group: 'Ukuran',
+        choices: [
+          { label: 'Regular 250 ml', extraPrice: 0 },
+          { label: 'Large 350 ml', extraPrice: 4000 },
+        ],
+      },
+      {
+        group: 'Gula',
+        choices: [
+          { label: 'Normal', extraPrice: 0 },
+          { label: 'Kurang manis', extraPrice: 0 },
+        ],
+      },
+      {
+        group: 'Es',
+        choices: [
+          { label: 'Es normal', extraPrice: 0 },
+          { label: 'Es sedikit', extraPrice: 0 },
+          { label: 'Tanpa es', extraPrice: 0 },
+        ],
+      },
+    ],
+  },
+  {
+    id: 'menu-minum-13',
+    tenantId: 'minuman',
+    tenantName: 'Kedai Segar Kampus',
+    name: 'Jus Mangga',
+    price: 11000,
+    category: 'Minuman',
+    imageUrl: '/images/Minuman/Jus%20Mangga.png',
+    description: 'Jus mangga manis segar musiman.',
+    isAvailable: false,
     isFavorite: false,
     options: [
       {

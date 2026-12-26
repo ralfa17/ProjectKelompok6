@@ -39,6 +39,7 @@ const HERO_SLIDES = [
     ctaLabel: 'Pesan Minuman',
     target: '/tenant/minuman',
     tenantId: 'minuman',
+    imageUrl: '/images/Minuman/kedaikopi.png',
   },
 ];
 
@@ -234,8 +235,9 @@ export default function HomePage() {
             {/* Slot foto menu di kanan yang sedikit keluar bingkai */}
             <div className="shrink-0 -mr-2 sm:mr-0 -my-2">
               <MenuImageSlot
+                imageUrl={currentSlide.imageUrl}
                 tenantId={currentSlide.tenantId}
-                alt="Menu unggulan"
+                alt={currentSlide.ctaLabel || 'Menu unggulan'}
                 ratio="square"
                 className="w-24 h-24 sm:w-36 sm:h-36 shadow-card border-2 border-white/25"
                 iconSize="w-10 h-10 sm:w-12 sm:h-12"
