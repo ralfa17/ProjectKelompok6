@@ -7,7 +7,7 @@ Dokumen ini adalah acuan bersama antara **Frontend Utama (App Shell)**, **Tim Te
 ## 1. `Tenant`
 ```ts
 type Tenant = {
-  id: string;               // Slug unik, misal: 'mi-ayam', 'ayam-geprek', 'minuman'
+  id: string;               // Slug unik, misal: 'mie-ayam', 'ayam-geprek', 'minuman'
   slug: string;             // Sama dengan id untuk URL /tenant/:tenantId
   name: string;             // Nama tampil stan kantin
   emoji: string;            // Emoji atau ikon representatif

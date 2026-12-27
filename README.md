@@ -25,7 +25,7 @@ Seluruh warna dan radius didefinisikan sebagai CSS variables di `src/index.css` 
 | **Error Prevention** | 10 Heuristik Nielsen & Shneiderman Rule #5 | Menu habis dinonaktifkan (`disabled`) dengan badge `Habis`; `ConfirmDialog` muncul sebelum menghapus item atau mengosongkan keranjang; validasi input ruangan saat checkout antar kampus. |
 | **Recognition Rather Than Recall** | 10 Heuristik Nielsen | Riwayat pesanan dilengkapi tombol **Pesan Lagi** 1-klik; kategori menu, gedung kampus, dan jadwal ambil ditampilkan sebagai pilihan terlihat. |
 | **Hukum Fitts (Fitts's Law)** | Ergonomi Interaksi | Seluruh tombol `+`, chip, dan CTA berukuran minimal `44×44px`; pada mobile, tombol **Keranjang bulat besar** diletakkan di tengah bottom nav tepat di zona jempol. |
-| **Hukum Hick (Hick's Law)** | Psikologi Kognitif | Kategori utama dibatasi 4 pilihan (`Semua`, `Mi Ayam`, `Ayam Geprek`, `Minuman`); jadwal ambil dan metode bayar masing-masing dibatasi 3 pilihan jelas. |
+| **Hukum Hick (Hick's Law)** | Psikologi Kognitif | Kategori utama dibatasi 4 pilihan (`Semua`, `Mie Ayam`, `Ayam Geprek`, `Minuman`); jadwal ambil dan metode bayar masing-masing dibatasi 3 pilihan jelas. |
 | **Aksesibilitas Dasar (WCAG AA)** | Standar Aksesibilitas Web | Rasio kontras teks utama `#2A1F1A` di atas `#FFF4EA`/`#FFFBF6` dan teks putih di atas `#C92A1E`/`#1F4FA3` memenuhi >= 4.5:1; atribut `aria-label`, `role="alert"`, dan `:focus-visible`. |
 
 ---

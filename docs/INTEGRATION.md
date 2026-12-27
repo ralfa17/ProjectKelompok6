@@ -4,11 +4,11 @@ Panduan singkat ini ditujukan untuk **Tim Tenant (3 orang)** dan **Tim Backend (
 
 ---
 
-## A. Untuk Tim Tenant (Mi Ayam, Ayam Geprek, Minuman)
+## A. Untuk Tim Tenant (Mie Ayam, Ayam Geprek, Minuman)
 
 ### 1. Lokasi File Kalian
 Masing-masing anggota tim cukup mengerjakan file di dalam folder berikut:
-- **Mi Ayam**: `src/features/tenants/mi-ayam/MiAyamPage.jsx`
+- **Mie Ayam**: `src/features/tenants/mie-ayam/MiAyamPage.jsx`
 - **Ayam Geprek**: `src/features/tenants/ayam-geprek/AyamGeprekPage.jsx`
 - **Minuman**: `src/features/tenants/minuman/MinumanPage.jsx`
 
@@ -27,7 +27,7 @@ Gunakan fungsi `getMenu(tenantId)` dari `src/services/api.js`:
 ```jsx
 import { getMenu } from '../../../services/api';
 
-const menus = await getMenu('mi-ayam'); // atau 'ayam-geprek' / 'minuman'
+const menus = await getMenu('mie-ayam'); // atau 'ayam-geprek' / 'minuman'
 ```
 
 ### 4. Cara Menambah Item ke Keranjang (`useCart`)
@@ -42,7 +42,7 @@ const handleAdd = (menu) => {
   addItem({
     menuItemId: menu.id,
     tenantId: menu.tenantId,
-    tenantName: 'Mi Ayam Mas Budi',
+    tenantName: 'Mie Ayam Mas Budi',
     name: menu.name,
     emoji: menu.emoji,
     price: menu.price,

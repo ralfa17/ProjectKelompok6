@@ -10,7 +10,7 @@ import { lazy } from 'react';
  */
 export const TENANT_REGISTRY = {
   'mi-ayam': {
-    name: 'Mi Ayam Mas Budi',
+    name: 'Mie Ayam Mas Budi',
     component: lazy(() => import('./mi-ayam/MiAyamPage')),
   },
   'ayam-geprek': {
