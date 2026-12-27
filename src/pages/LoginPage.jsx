@@ -24,7 +24,7 @@ export default function LoginPage() {
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!identifier.trim() || identifier.trim().length < 4) {
-      setError('Masukkan Email kampus atau NIM minimal 4 karakter.');
+      setError('Masukkan Email atau NIM minimal 4 karakter.');
       return;
     }
     setError('');
@@ -42,14 +42,14 @@ export default function LoginPage() {
           </div>
           <h1 className="text-2xl font-extrabold text-ink">Masuk ke KantinKu</h1>
           <p className="text-sm text-ink-muted">
-            Gunakan NIM atau Email kampus untuk memesan lebih cepat.
+            Gunakan NIM atau Email untuk memesan lebih cepat.
           </p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <Input
-            label="Email Kampus atau NIM"
-            placeholder="Contoh: 2024101045 atau nama@umc.ac.id"
+            label="Email atau NIM"
+            placeholder="Contoh: 2025123455 atau nama@gmail.com"
             value={identifier}
             onChange={(e) => {
               setIdentifier(e.target.value);
@@ -61,7 +61,7 @@ export default function LoginPage() {
 
           <Input
             label="Nama Panggilan (opsional)"
-            placeholder="Contoh: Ridho"
+            placeholder="Contoh: Robert"
             value={name}
             onChange={(e) => setName(e.target.value)}
             leftIcon={<UserCheck className="w-4 h-4" strokeWidth={1.75} />}

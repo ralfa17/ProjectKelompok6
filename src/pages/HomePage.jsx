@@ -45,7 +45,7 @@ const HERO_SLIDES = [
 // Hukum Hick: kategori utama dibatasi 4 pilihan jelas
 const CATEGORIES = [
   { key: 'Semua', label: 'Semua', icon: LayoutGrid },
-  { key: 'Mi Ayam', label: 'Mi Ayam', icon: Soup },
+  { key: 'Mie Ayam', label: 'Mie Ayam', icon: Soup },
   { key: 'Ayam Geprek', label: 'Ayam Geprek', icon: Drumstick },
   { key: 'Minuman', label: 'Minuman', icon: CupSoda },
 ];
@@ -189,7 +189,7 @@ export default function HomePage() {
           <Input
             autoFocus
             aria-label="Cari menu atau stan kantin"
-            placeholder="Cari mi ayam, geprek keju, atau es teh..."
+            placeholder="Cari Mie Ayam, geprek keju, atau es teh..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             leftIcon={<Search className="w-4 h-4" strokeWidth={1.75} />}

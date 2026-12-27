@@ -7,7 +7,7 @@ import { getMenu } from '../services/api';
 import { useCart } from '../context/CartContext';
 import { useToast } from '../context/ToastContext';
 
-const CATEGORIES = ['Semua', 'Mi Ayam', 'Ayam Geprek', 'Minuman'];
+const CATEGORIES = ['Semua', 'Mie Ayam', 'Ayam Geprek', 'Minuman'];
 
 /**
  * Halaman Menu lengkap (/menu) untuk tab "Menu" di BottomNav & link "Lihat Semua".
